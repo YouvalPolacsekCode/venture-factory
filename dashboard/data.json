@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-04T03:42:56+00:00",
-    "idt": "2026-12-04T06:42:56+03:00"
+    "utc": "2026-12-05T11:19:17+00:00",
+    "idt": "2026-12-05T14:19:17+03:00"
   },
   "funnel": {
     "candidates": 500,
@@ -803,41 +803,6 @@
   },
   "activity": [
     {
-      "date": "2026-11-28",
-      "agents": {
-        "build_decisions": {
-          "skipped": 1
-        },
-        "cost_gain": {
-          "skipped": 1
-        },
-        "daily_summary": {
-          "failed": 1
-        },
-        "lead_research": {
-          "skipped": 1
-        },
-        "market_radar": {
-          "failed": 1
-        },
-        "opportunity_scoring": {
-          "skipped": 1
-        },
-        "pain_validation": {
-          "failed": 1
-        },
-        "product_design": {
-          "skipped": 1
-        },
-        "responsiveness_test": {
-          "skipped": 1
-        },
-        "service_builder": {
-          "skipped": 1
-        }
-      }
-    },
-    {
       "date": "2026-11-29",
       "agents": {
         "build_decisions": {
@@ -983,6 +948,41 @@
     },
     {
       "date": "2026-12-04",
+      "agents": {
+        "build_decisions": {
+          "skipped": 1
+        },
+        "cost_gain": {
+          "skipped": 1
+        },
+        "daily_summary": {
+          "failed": 1
+        },
+        "lead_research": {
+          "skipped": 1
+        },
+        "market_radar": {
+          "failed": 1
+        },
+        "opportunity_scoring": {
+          "skipped": 1
+        },
+        "pain_validation": {
+          "failed": 1
+        },
+        "product_design": {
+          "skipped": 1
+        },
+        "responsiveness_test": {
+          "skipped": 1
+        },
+        "service_builder": {
+          "skipped": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
       "agents": {
         "build_decisions": {
           "skipped": 1

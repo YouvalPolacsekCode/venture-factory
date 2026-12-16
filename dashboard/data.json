@@ -1,7 +1,7 @@
 {
   "generated_at": {
-    "utc": "2026-12-15T22:22:16+00:00",
-    "idt": "2026-12-16T01:22:16+03:00"
+    "utc": "2026-12-16T13:50:04+00:00",
+    "idt": "2026-12-16T16:50:04+03:00"
   },
   "funnel": {
     "candidates": 500,
@@ -985,34 +985,34 @@
       "date": "2026-12-16",
       "agents": {
         "build_decisions": {
-          "skipped": 1
+          "skipped": 2
         },
         "cost_gain": {
-          "skipped": 1
+          "skipped": 2
         },
         "daily_summary": {
-          "failed": 1
+          "failed": 2
         },
         "lead_research": {
-          "skipped": 1
+          "skipped": 2
         },
         "market_radar": {
-          "failed": 1
+          "failed": 2
         },
         "opportunity_scoring": {
-          "skipped": 1
+          "skipped": 2
         },
         "pain_validation": {
-          "failed": 1
+          "failed": 2
         },
         "product_design": {
-          "skipped": 1
+          "skipped": 2
         },
         "responsiveness_test": {
-          "skipped": 1
+          "skipped": 2
         },
         "service_builder": {
-          "skipped": 1
+          "skipped": 2
         }
       }
     }
